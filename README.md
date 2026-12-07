@@ -56,3 +56,16 @@ assert a.verify(fp)              # 核验通过；篡改即现形
 利用：①格点规范形算法可复用于版式/布局比对与图纸完整性核验；
 ②与 taichu（振荡谱）、hunlun（封装）同谱系，构成确定性封印家族的几何分支；
 ③形量精确性可作为其他几何仓回归测试的对照基准。
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">
+  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
+  🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
+</p>
+
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<!-- PORTAL:END -->
