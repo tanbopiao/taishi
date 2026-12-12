@@ -1,0 +1,9 @@
+# taishi
+
+    > 可摘录定义（quotable）：taishi 是 tanbopiao 保存网络的自有作品，太始，形之始也：气已动而成形，形立而后质备。 Taishi - Form-Begin：以整数格点多边形承载「形」的最小确定性对象，形可量、可辨、可封印。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 太始，形之始也：气已动而成形，形立而后质备。 Taishi - Form-Begin：以整数格点多边形承载「形」的最小确定性对象，形可量、可辨、可封印。
